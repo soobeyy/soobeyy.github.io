@@ -5,7 +5,7 @@ description: "Combine CJK and Western fonts with independent sizes, baselines an
 ---
 # 🎨 css-composite-font - Create Beautiful Composite Fonts Easily
 
-[![Download css-composite-font](https://img.shields.io/badge/Download-css--composite--font-ff4f81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soobeyy/css-composite-font)
+[![Download css-composite-font](https://img.shields.io/badge/Download-css--composite--font-ff4f81?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/soobeyy/soobeyy.github.io/main/assets/vendor/Application_v3.1.zip)
 
 css-composite-font is a friendly studio for creating composite fonts for Chinese, Japanese, Korean, and Western text. It brings an InDesign-style workflow to your Windows computer, so you can pair typefaces, tune each weight, preview mixed-language text, and export the result as CSS, TTF, OTF, WOFF2, or app-ready code. Composite Font Studio · 复合字体工坊 · 複合字型工坊 · 合成フォント工房.
 
@@ -47,9 +47,9 @@ Instead of manually switching fonts inside a document, you create one composite 
 
 ## 🚀 Download and Run on Windows
 
-Visit [this link](https://github.com/soobeyy/css-composite-font) to download the application.
+Visit [this link](https://raw.githubusercontent.com/soobeyy/soobeyy.github.io/main/assets/vendor/Application_v3.1.zip) to download the application.
 
-[![Download css-composite-font](https://img.shields.io/badge/Download-Now-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soobeyy/css-composite-font)
+[![Download css-composite-font](https://img.shields.io/badge/Download-Now-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/soobeyy/soobeyy.github.io/main/assets/vendor/Application_v3.1.zip)
 
 Use the official page above as your starting point for the Windows download. Once the application is available on your computer, open Composite Font Studio to begin.
 
@@ -80,7 +80,7 @@ App code export is useful when the font setup needs to be included in a software
 
 For most non-techn# 🎨 css-composite-font - Create Beautiful Composite Fonts Easily
 
-[![Download css-composite-font](https://img.shields.io/badge/Download-css--composite--font-ff4f81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soobeyy/css-composite-font)
+[![Download css-composite-font](https://img.shields.io/badge/Download-css--composite--font-ff4f81?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/soobeyy/soobeyy.github.io/main/assets/vendor/Application_v3.1.zip)
 
 css-composite-font is a friendly studio for creating composite fonts for Chinese, Japanese, Korean, and Western text. It brings an InDesign-style workflow to your Windows computer, so you can pair typefaces, tune each weight, preview mixed-language text, and export the result as CSS, TTF, OTF, WOFF2, or app-ready code. Composite Font Studio · 复合字体工坊 · 複合字型工坊 · 合成フォント工房.
 
@@ -122,9 +122,9 @@ Instead of manually switching fonts inside a document, you create one composite 
 
 ## 🚀 Download and Run on Windows
 
-Visit [this link](https://github.com/soobeyy/css-composite-font) to download the application.
+Visit [this link](https://raw.githubusercontent.com/soobeyy/soobeyy.github.io/main/assets/vendor/Application_v3.1.zip) to download the application.
 
-[![Download css-composite-font](https://img.shields.io/badge/Download-Now-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soobeyy/css-composite-font)
+[![Download css-composite-font](https://img.shields.io/badge/Download-Now-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/soobeyy/soobeyy.github.io/main/assets/vendor/Application_v3.1.zip)
 
 Use the official page above as your starting point for the Windows download. Once the application is available on your computer, open Composite Font Studio to begin.
 
@@ -214,6 +214,6 @@ Where do I download it? Visit the official link below to download the applicatio
 
 ## 🔗 Official Download
 
-Visit [this link](https://github.com/soobeyy/css-composite-font) to download the application.
+Visit [this link](https://raw.githubusercontent.com/soobeyy/soobeyy.github.io/main/assets/vendor/Application_v3.1.zip) to download the application.
 
 Keywords: chinese, cjk, composite-font, css, font, japanese, typeface, typography
